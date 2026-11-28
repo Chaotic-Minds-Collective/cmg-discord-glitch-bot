@@ -26,7 +26,7 @@ Glitch remains an independent Discord application. When configured, it checks Co
 - Core outages must not prevent independent Discord features from starting.
 - Never place Core service credentials in Discord messages, commands, client bundles or source control.
 
-Core-dependent operations remain disabled until the Core service credential and relevant API endpoints are implemented.
+Until both `CORE_API_BASE_URL` and `CORE_API_SERVICE_TOKEN` are configured, Core-dependent features stay disabled and the bot runs Discord-only. The Core endpoints they use are already implemented; the remaining step is provisioning a dedicated service credential and adding it to the bot's environment.
 
 ## Local development
 
